@@ -1,0 +1,10 @@
+{
+    "sim_time" : 60,
+    "data_dir": "sim_1",
+    "car_locations" : "car_locations.csv",
+    "random_seed": 0,
+    "num_cars": -1,
+    "projectairsim" : false,
+    "airsim_address" : "airsim",
+    "protected_objects" : ["Porch", "PhysXCar", "SimModeCar", "Traffic"]
+  }

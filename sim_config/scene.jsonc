@@ -1,0 +1,849 @@
+{
+    "id": "SceneDroneSensors",
+    "actors": [
+        {
+            "type": "robot",
+            "name": "Drone1",
+            "origin": {
+                "xyz": "0.0 0.0 0.0",
+                "rpy-deg": "0.0 0.0 0.0"
+            },
+            "robot-config": "robot_quadrotor_fastphysics_sensors.jsonc"
+        }
+    ],
+    "clock": {
+        "type": "steppable",
+        "step-ns": 3000000,
+        "real-time-update-rate": 3000000,
+        "pause-on-start": false
+    },
+    "home-geo-point": {
+        "latitude": 47.641468,
+        "longitude": -122.140165,
+        "altitude": 122.0
+    },
+    "segmentation": {
+        "initialize-ids": true,
+        "ignore-existing": false,
+        "use-owner-name": true
+    },
+    "scene-type": "UnrealNative",
+    "environment-actors": [
+        {
+            "type": "env_car",
+            "name": "Traffic_car_01",
+            "origin": {
+                "xyz": "138.7 32.1 0.2",
+                "rpy-deg": "0 0 180.0"
+            },
+            "env-actor-config": [
+                "env_actor_car_vehicle13_police.jsonc",
+                "env_actor_car_color_purple.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_02",
+            "origin": {
+                "xyz": "22.8 -98.8 0.2",
+                "rpy-deg": "0 0 -0.0"
+            },
+            "env-actor-config": [
+                "env_actor_car_vehicle12_taxi.jsonc",
+                "env_actor_car_color_purple.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_03",
+            "origin": {
+                "xyz": "124.3 -100.3 0.2",
+                "rpy-deg": "0 0 90.0"
+            },
+            "env-actor-config": [
+                "env_actor_car_coupe.jsonc",
+                "env_actor_car_color_green.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_04",
+            "origin": {
+                "xyz": "-112.5 143.2 0.2",
+                "rpy-deg": "0 0 90.0"
+            },
+            "env-actor-config": [
+                "env_actor_car_vehicle08_truck.jsonc",
+                "env_actor_car_color_red.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_05",
+            "origin": {
+                "xyz": "-3.7 60.0 0.2",
+                "rpy-deg": "0 0 90.0"
+            },
+            "env-actor-config": [
+                "env_actor_car_vehicle04_truck.jsonc",
+                "env_actor_car_color_green.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_06",
+            "origin": {
+                "xyz": "132.8 52.3 0.2",
+                "rpy-deg": "0 0 -85.0"
+            },
+            "env-actor-config": [
+                "env_actor_car_vehicle07_car.jsonc",
+                "env_actor_car_color_orange.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_07",
+            "origin": {
+                "xyz": "132.8 -60.2 0.2",
+                "rpy-deg": "0 0 -85.0"
+            },
+            "env-actor-config": [
+                "env_actor_car_vehicle09_van.jsonc",
+                "env_actor_car_color_dark_green.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_08",
+            "origin": {
+                "xyz": "-53.9 -133.2 0.2",
+                "rpy-deg": "0 0 2.5"
+            },
+            "env-actor-config": [
+                "env_actor_car_vehicle08_truck.jsonc",
+                "env_actor_car_color_dark_blue.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_09",
+            "origin": {
+                "xyz": "51.7 3.1 0.2",
+                "rpy-deg": "0 0 180.0"
+            },
+            "env-actor-config": [
+                "env_actor_car_vehicle01_van.jsonc",
+                "env_actor_car_color_dark_blue.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_10",
+            "origin": {
+                "xyz": "84.3 -105.9 0.2",
+                "rpy-deg": "0 0 -85.0"
+            },
+            "env-actor-config": [
+                "env_actor_car_vehicle12_taxi.jsonc",
+                "env_actor_car_color_dark_black.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_11",
+            "origin": {
+                "xyz": "86.2 131.4 0.2",
+                "rpy-deg": "0 0 180.0"
+            },
+            "env-actor-config": [
+                "env_actor_car_vehicle09_van.jsonc",
+                "env_actor_car_color_green.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_12",
+            "origin": {
+                "xyz": "18.4 -140.6 0.2",
+                "rpy-deg": "0 0 85.0"
+            },
+            "env-actor-config": [
+                "env_actor_car_vehicle08_truck.jsonc",
+                "env_actor_car_color_yellow.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_13",
+            "origin": {
+                "xyz": "9.4 29.8 0.2",
+                "rpy-deg": "0 0 177.4"
+            },
+            "env-actor-config": [
+                "env_actor_car_vehicle12_taxi.jsonc",
+                "env_actor_car_color_violet.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_14",
+            "origin": {
+                "xyz": "-131.9 -54.8 0.2",
+                "rpy-deg": "0 0 90.0"
+            },
+            "env-actor-config": [
+                "env_actor_car_shelby.jsonc",
+                "env_actor_car_color_green.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_15",
+            "origin": {
+                "xyz": "-13.2 -101.3 0.2",
+                "rpy-deg": "0 0 190.0"
+            },
+            "env-actor-config": [
+                "env_actor_car_minivan.jsonc",
+                "env_actor_car_color_yellow.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_16",
+            "origin": {
+                "xyz": "-131.9 30.0 0.2",
+                "rpy-deg": "0 0 90.0"
+            },
+            "env-actor-config": [
+                "env_actor_car_minivan.jsonc",
+                "env_actor_car_color_white.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_17",
+            "origin": {
+                "xyz": "-126.2 -143.0 0.1",
+                "rpy-deg": "0 0 161.2"
+            },
+            "env-actor-config": [
+                "env_actor_car_vehicle03_car.jsonc",
+                "env_actor_car_color_red.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_18",
+            "origin": {
+                "xyz": "-62.4 -115.6 0.2",
+                "rpy-deg": "0 0 261.8"
+            },
+            "env-actor-config": [
+                "env_actor_car_vehicle08_truck.jsonc",
+                "env_actor_car_color_dark_black.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_19",
+            "origin": {
+                "xyz": "110.4 -117.5 0.2",
+                "rpy-deg": "0 0 65.0"
+            },
+            "env-actor-config": [
+                "env_actor_car_vehicle03_car.jsonc",
+                "env_actor_car_color_purple.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_20",
+            "origin": {
+                "xyz": "4.7 -110.0 0.2",
+                "rpy-deg": "0 0 90.0"
+            },
+            "env-actor-config": [
+                "env_actor_car_vehicle03_car.jsonc",
+                "env_actor_car_color_violet.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_21",
+            "origin": {
+                "xyz": "84.3 -30.2 0.2",
+                "rpy-deg": "0 0 -85.0"
+            },
+            "env-actor-config": [
+                "env_actor_car_vehicle10_bus.jsonc",
+                "env_actor_car_color_dark_green.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_22",
+            "origin": {
+                "xyz": "72.6 -143.1 0.2",
+                "rpy-deg": "0 0 10.0"
+            },
+            "env-actor-config": [
+                "env_actor_car_vehicle08_truck.jsonc",
+                "env_actor_car_color_red.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_23",
+            "origin": {
+                "xyz": "-101.6 -5.4 0.2",
+                "rpy-deg": "0 0 2.5"
+            },
+            "env-actor-config": [
+                "env_actor_car_vehicle07_car.jsonc",
+                "env_actor_car_color_silver.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_24",
+            "origin": {
+                "xyz": "43.1 131.4 0.2",
+                "rpy-deg": "0 0 180.0"
+            },
+            "env-actor-config": [
+                "env_actor_car_vehicle01_van.jsonc",
+                "env_actor_car_color_blue.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_25",
+            "origin": {
+                "xyz": "140.7 -114.3 0.2",
+                "rpy-deg": "0 0 -0.0"
+            },
+            "env-actor-config": [
+                "env_actor_car_vehicle12_taxi.jsonc",
+                "env_actor_car_color_silver.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_26",
+            "origin": {
+                "xyz": "75.8 -68.9 0.2",
+                "rpy-deg": "0 0 90.0"
+            },
+            "env-actor-config": [
+                "env_actor_car_coupe.jsonc",
+                "env_actor_car_color_dark_black.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_27",
+            "origin": {
+                "xyz": "-33.6 131.4 0.2",
+                "rpy-deg": "0 0 180.0"
+            },
+            "env-actor-config": [
+                "env_actor_car_vehicle11_truck.jsonc",
+                "env_actor_car_color_purple.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_28",
+            "origin": {
+                "xyz": "4.7 76.2 0.2",
+                "rpy-deg": "0 0 268.1"
+            },
+            "env-actor-config": [
+                "env_actor_car_vehicle11_truck.jsonc",
+                "env_actor_car_color_white.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_29",
+            "origin": {
+                "xyz": "-57.4 122.9 0.2",
+                "rpy-deg": "0 0 2.5"
+            },
+            "env-actor-config": [
+                "env_actor_car_vehicle10_bus.jsonc",
+                "env_actor_car_color_blue.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_30",
+            "origin": {
+                "xyz": "-140.1 77.6 0.2",
+                "rpy-deg": "0 0 150.0"
+            },
+            "env-actor-config": [
+                "env_actor_car_vehicle09_van.jsonc",
+                "env_actor_car_color_red.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_31",
+            "origin": {
+                "xyz": "13.6 60.3 -0.3",
+                "rpy-deg": "0 0 -0.0"
+            },
+            "env-actor-config": [
+                "env_actor_car_vehicle13_police.jsonc",
+                "env_actor_car_color_orange.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_32",
+            "origin": {
+                "xyz": "19.3 122.9 0.2",
+                "rpy-deg": "0 0 2.5"
+            },
+            "env-actor-config": [
+                "env_actor_car_suv2.jsonc",
+                "env_actor_car_color_yellow.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_33",
+            "origin": {
+                "xyz": "-39.3 -124.7 0.2",
+                "rpy-deg": "0 0 180.0"
+            },
+            "env-actor-config": [
+                "env_actor_car_vehicle03_car.jsonc",
+                "env_actor_car_color_yellow.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_34",
+            "origin": {
+                "xyz": "-123.5 35.1 0.2",
+                "rpy-deg": "0 0 -85.0"
+            },
+            "env-actor-config": [
+                "env_actor_car_vehicle13_police.jsonc",
+                "env_actor_car_color_dark_black.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_35",
+            "origin": {
+                "xyz": "4.8 -20.7 0.2",
+                "rpy-deg": "0 0 -85.0"
+            },
+            "env-actor-config": [
+                "env_actor_car_suv2.jsonc",
+                "env_actor_car_color_violet.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_36",
+            "origin": {
+                "xyz": "-123.5 91.4 0.2",
+                "rpy-deg": "0 0 90.0"
+            },
+            "env-actor-config": [
+                "env_actor_car_suv2.jsonc",
+                "env_actor_car_color_dark_green.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_37",
+            "origin": {
+                "xyz": "124.3 44.5 0.2",
+                "rpy-deg": "0 0 90.0"
+            },
+            "env-actor-config": [
+                "env_actor_car_vehicle12_taxi.jsonc",
+                "env_actor_car_color_dark_blue.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_38",
+            "origin": {
+                "xyz": "114.0 81.1 0.2",
+                "rpy-deg": "0 0 0.0"
+            },
+            "env-actor-config": [
+                "env_actor_car_vehicle12_taxi.jsonc",
+                "env_actor_car_color_silver.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_39",
+            "origin": {
+                "xyz": "-120.3 -133.2 0.2",
+                "rpy-deg": "0 0 2.5"
+            },
+            "env-actor-config": [
+                "env_actor_car_vehicle07_car.jsonc",
+                "env_actor_car_color_dark_black.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_40",
+            "origin": {
+                "xyz": "-24.6 95.1 -0.8",
+                "rpy-deg": "0 0 190.0"
+            },
+            "env-actor-config": [
+                "env_actor_car_minivan.jsonc",
+                "env_actor_car_color_orange.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_41",
+            "origin": {
+                "xyz": "25.3 -133.2 0.2",
+                "rpy-deg": "0 0 2.5"
+            },
+            "env-actor-config": [
+                "env_actor_car_vehicle08_truck.jsonc",
+                "env_actor_car_color_red.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_42",
+            "origin": {
+                "xyz": "94.0 122.9 0.2",
+                "rpy-deg": "0 0 2.5"
+            },
+            "env-actor-config": [
+                "env_actor_car_minivan.jsonc",
+                "env_actor_car_color_green.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_43",
+            "origin": {
+                "xyz": "-123.5 -20.7 0.2",
+                "rpy-deg": "0 0 -85.0"
+            },
+            "env-actor-config": [
+                "env_actor_car_vehicle08_truck.jsonc",
+                "env_actor_car_color_green.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_44",
+            "origin": {
+                "xyz": "-78.9 -141.5 0.2",
+                "rpy-deg": "0 0 90.0"
+            },
+            "env-actor-config": [
+                "env_actor_car_vehicle11_truck.jsonc",
+                "env_actor_car_color_dark_black.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_45",
+            "origin": {
+                "xyz": "-44.7 138.9 0.2",
+                "rpy-deg": "0 0 90.0"
+            },
+            "env-actor-config": [
+                "env_actor_car_vehicle08_truck.jsonc",
+                "env_actor_car_color_orange.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_46",
+            "origin": {
+                "xyz": "132.8 -92.6 0.2",
+                "rpy-deg": "0 0 -85.0"
+            },
+            "env-actor-config": [
+                "env_actor_car_vehicle13_police.jsonc",
+                "env_actor_car_color_silver.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_47",
+            "origin": {
+                "xyz": "141.9 28.8 0.2",
+                "rpy-deg": "0 0 170.0"
+            },
+            "env-actor-config": [
+                "env_actor_car_suv2.jsonc",
+                "env_actor_car_color_violet.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_48",
+            "origin": {
+                "xyz": "124.3 -35.3 0.2",
+                "rpy-deg": "0 0 90.0"
+            },
+            "env-actor-config": [
+                "env_actor_car_vehicle08_truck.jsonc",
+                "env_actor_car_color_violet.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_49",
+            "origin": {
+                "xyz": "-32.1 98.2 -0.8",
+                "rpy-deg": "0 0 170.0"
+            },
+            "env-actor-config": [
+                "env_actor_car_vehicle01_van.jsonc",
+                "env_actor_car_color_red.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_50",
+            "origin": {
+                "xyz": "-101.6 122.9 0.2",
+                "rpy-deg": "0 0 2.5"
+            },
+            "env-actor-config": [
+                "env_actor_car_minivan.jsonc",
+                "env_actor_car_color_violet.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_51",
+            "origin": {
+                "xyz": "23.6 -5.4 0.2",
+                "rpy-deg": "0 0 2.5"
+            },
+            "env-actor-config": [
+                "env_actor_car_vehicle12_taxi.jsonc",
+                "env_actor_car_color_purple.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_52",
+            "origin": {
+                "xyz": "-13.6 13.7 -0.7",
+                "rpy-deg": "0 0 176.9"
+            },
+            "env-actor-config": [
+                "env_actor_car_vehicle03_car.jsonc",
+                "env_actor_car_color_violet.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_53",
+            "origin": {
+                "xyz": "-118.9 -143.0 0.1",
+                "rpy-deg": "0 0 -40.5"
+            },
+            "env-actor-config": [
+                "env_actor_car_suv2.jsonc",
+                "env_actor_car_color_green.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_54",
+            "origin": {
+                "xyz": "11.4 33.3 0.2",
+                "rpy-deg": "0 0 182.6"
+            },
+            "env-actor-config": [
+                "env_actor_car_shelby.jsonc",
+                "env_actor_car_color_dark_green.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_55",
+            "origin": {
+                "xyz": "-16.0 -46.4 0.2",
+                "rpy-deg": "0 0 -0.2"
+            },
+            "env-actor-config": [
+                "env_actor_car_vehicle13_police.jsonc",
+                "env_actor_car_color_dark_blue.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_56",
+            "origin": {
+                "xyz": "124.3 -68.0 0.2",
+                "rpy-deg": "0 0 90.0"
+            },
+            "env-actor-config": [
+                "env_actor_car_coupe.jsonc",
+                "env_actor_car_color_violet.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_57",
+            "origin": {
+                "xyz": "145.9 -47.6 0.2",
+                "rpy-deg": "0 0 -5.0"
+            },
+            "env-actor-config": [
+                "env_actor_car_vehicle10_bus.jsonc",
+                "env_actor_car_color_green.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_58",
+            "origin": {
+                "xyz": "75.8 -58.2 0.2",
+                "rpy-deg": "0 0 90.0"
+            },
+            "env-actor-config": [
+                "env_actor_car_vehicle07_car.jsonc",
+                "env_actor_car_color_dark_black.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_59",
+            "origin": {
+                "xyz": "152.5 -51.2 0.2",
+                "rpy-deg": "0 0 10.0"
+            },
+            "env-actor-config": [
+                "env_actor_car_minivan.jsonc",
+                "env_actor_car_color_white.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_60",
+            "origin": {
+                "xyz": "132.8 -27.5 0.2",
+                "rpy-deg": "0 0 -85.0"
+            },
+            "env-actor-config": [
+                "env_actor_car_vehicle12_taxi.jsonc",
+                "env_actor_car_color_dark_blue.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_61",
+            "origin": {
+                "xyz": "-110.5 46.5 -0.6",
+                "rpy-deg": "0 0 0.0"
+            },
+            "env-actor-config": [
+                "env_actor_car_shelby.jsonc",
+                "env_actor_car_color_blue.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_62",
+            "origin": {
+                "xyz": "-131.9 -102.6 0.2",
+                "rpy-deg": "0 0 90.0"
+            },
+            "env-actor-config": [
+                "env_actor_car_vehicle13_police.jsonc",
+                "env_actor_car_color_dark_black.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_63",
+            "origin": {
+                "xyz": "140.5 -16.7 0.2",
+                "rpy-deg": "0 0 5.0"
+            },
+            "env-actor-config": [
+                "env_actor_car_vehicle11_truck.jsonc",
+                "env_actor_car_color_silver.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_64",
+            "origin": {
+                "xyz": "-3.7 -59.4 0.2",
+                "rpy-deg": "0 0 90.0"
+            },
+            "env-actor-config": [
+                "env_actor_car_vehicle10_bus.jsonc",
+                "env_actor_car_color_purple.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_65",
+            "origin": {
+                "xyz": "75.8 -113.7 0.2",
+                "rpy-deg": "0 0 90.0"
+            },
+            "env-actor-config": [
+                "env_actor_car_vehicle13_police.jsonc",
+                "env_actor_car_color_yellow.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_66",
+            "origin": {
+                "xyz": "-105.8 -124.7 0.2",
+                "rpy-deg": "0 0 180.0"
+            },
+            "env-actor-config": [
+                "env_actor_car_vehicle08_truck.jsonc",
+                "env_actor_car_color_green.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_67",
+            "origin": {
+                "xyz": "62.9 -124.7 0.2",
+                "rpy-deg": "0 0 180.0"
+            },
+            "env-actor-config": [
+                "env_actor_car_vehicle08_truck.jsonc",
+                "env_actor_car_color_dark_green.jsonc"
+            ]
+        },
+        {
+            "type": "env_car",
+            "name": "Traffic_car_68",
+            "origin": {
+                "xyz": "-33.6 3.1 0.2",
+                "rpy-deg": "0 0 180.0"
+            },
+            "env-actor-config": [
+                "env_actor_car_vehicle13_police.jsonc",
+                "env_actor_car_color_dark_green.jsonc"
+            ]
+        }
+    ]
+}
